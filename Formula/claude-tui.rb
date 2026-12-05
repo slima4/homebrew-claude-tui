@@ -1,8 +1,8 @@
 class ClaudeTui < Formula
   desc "Real-time statusline, live monitor, and session analytics for Claude Code"
   homepage "https://slima4.github.io/claude-tui/"
-  url "https://github.com/slima4/claude-tui/archive/refs/tags/v0.8.11.tar.gz"
-  sha256 "44542ef1265c5969d114c90a3b63ec8f1cec8dfafa2d8b036279ad4850cd1529"
+  url "https://github.com/slima4/claude-tui/archive/refs/tags/v0.8.12.tar.gz"
+  sha256 "110d509a00e9ea75d690397ba7bd24d53aee282cd41141cbc2004fd8f41fd124"
   license "MIT"
 
   depends_on "python@3"
